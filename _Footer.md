@@ -1,1 +1,1 @@
-<p style="text-align: justify;"><span style="font-family: 'times new roman', times, serif; font-size: 18pt; color: #ff0000;"><strong>kienthuc1805.com</strong> <em>Kênh Chuyên Tổng Hợp Và Chia Sẻ Tin Tức</em></span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times, serif; font-size: 18pt; color: #ff0000;"><a href="https://kienthuc1805.com/"><strong>kienthuc1805.com</strong></a> <em>Kênh Chuyên Tổng Hợp Và Chia Sẻ Tin Tức</em></span></p>
